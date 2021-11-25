@@ -26,7 +26,7 @@
 
 Set http header `Authorizatrion: bearer {token}`
 
-<span style="font-size:1.2rem">Request body</span>
+**Request body**
 
 All field are required
 
@@ -50,7 +50,7 @@ All field are required
 
 Set http header `Authorizatrion: bearer {token}`
 
-<span style="font-size:1.2rem">Request body</span>
+**Request body**
 
 All field are required
 
@@ -71,9 +71,10 @@ All field are required
 **POST** /restaurant/rate
 
 **Requires login as _USER_**
+
 Set http header `Authorizatrion: bearer {token}`
 
-<span style="font-size:1.2rem">Request body</span>
+**Request body**
 
 All field are required
 
