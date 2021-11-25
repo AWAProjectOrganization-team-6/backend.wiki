@@ -4,13 +4,19 @@
 
 **GET** /restaurant
 
+<br>
+
 ## Get single restaurant
 
 **GET** /restaurant/{restaurantId}
 
+<br>
+
 ## Get restaurants menu
 
 **GET** /restaurant/{restaurantId}/menu
+
+<br>
 
 ## Create restaurant
 
@@ -34,6 +40,8 @@ All field are required
 }
 ```
 
+<br>
+
 ## Modify restaurant
 
 **PUT** /restaurant
@@ -55,6 +63,8 @@ All field are required
     "picture": "image.jpg"
 }
 ```
+
+<br>
 
 ## Rate restaurant
 
