@@ -20,7 +20,7 @@
 
 Set http header `Authorizatrion: bearer {token}`
 
-### Request body
+<span style="font-size:1.2rem">Request body</span>
 
 All field are required
 
@@ -42,7 +42,7 @@ All field are required
 
 Set http header `Authorizatrion: bearer {token}`
 
-### Request body
+<span style="font-size:1.2rem">Request body</span>
 
 All field are required
 
@@ -63,7 +63,7 @@ All field are required
 **Requires login as _USER_**
 Set http header `Authorizatrion: bearer {token}`
 
-### Request body
+<span style="font-size:1.2rem">Request body</span>
 
 All field are required
 
