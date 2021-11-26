@@ -1,3 +1,12 @@
+# Login
+
+## User login
+
+**POST** /login
+
+Request must set http Authoriztion header to basic
+and provide user account username and password.
+
 # Restaurant
 
 ## Get all restaurants
@@ -24,11 +33,11 @@
 
 **Requires login as _ADMIN_**
 
-Set http header `Authorizatrion: bearer {token}`
+Set http header `Authorizatrion: bearer {token}`.
 
 **Request body**
 
-All field are required
+All field are required.
 
 ```json
 {
@@ -48,11 +57,11 @@ All field are required
 
 **Requires login as _ADMIN_**
 
-Set http header `Authorizatrion: bearer {token}`
+Set http header `Authorizatrion: bearer {token}`.
 
 **Request body**
 
-All field are required
+All field are required.
 
 ```json
 {
@@ -72,11 +81,11 @@ All field are required
 
 **Requires login as _USER_**
 
-Set http header `Authorizatrion: bearer {token}`
+Set http header `Authorizatrion: bearer {token}`.
 
 **Request body**
 
-All field are required
+All field are required.
 
 ```json
 {
