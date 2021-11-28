@@ -76,7 +76,7 @@ All field are required.
 | restaurant | non zero integer        | yes      |
 | info       | `restaurantInfo` object | yes      |
 
-**`restaurantInfo` Object**
+**`restaurantInfo` object**
 
 | field       | type                    | required |
 | ----------- | ----------------------- | -------- |
