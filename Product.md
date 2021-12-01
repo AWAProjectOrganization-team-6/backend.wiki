@@ -104,37 +104,15 @@ Set http header `Authorization: bearer {token}`.
 
 All field are required.
 
-| field      | type                    | required |
-| ---------- | ----------------------- | -------- |
-| restaurant | non zero integer        | yes      |
-| products   | array of `productInfo`s | yes      |
-
-**`productInfo` object**
-
-All fields are not required.
-
-| field       | type             | required |
-| ----------- | ---------------- | -------- |
-| product_id  | non zero integer | yes      |
-| name        | string           | no       |
-| description | string           | no       |
-| price       | number           | no       |
-| type        | string           | no       |
-| picture     | string           | no       |
+| field      | type                       | required |
+| ---------- | -------------------------- | -------- |
+| restaurant | non zero integer           | yes      |
+| products   | array of product entry ids | yes      |
 
 ```json
 {
     "restaurant": 1,
-    "products": [
-        {
-            "product_id": 1,
-            "name": "product name",
-            "description": "product description",
-            "price": 12.35,
-            "type": "product category",
-            "picture": "product image"
-        }
-    ]
+    "products": [1, 2, 3, 4]
 }
 ```
 
