@@ -28,7 +28,7 @@ Set http header `Authorization: bearer {token}`.
 
 **Request body**
 
-All field are required.
+All fields are required.
 
 | field       | type                    | required |
 | ----------- | ----------------------- | -------- |
@@ -60,7 +60,7 @@ Set http header `Authorization: bearer {token}`.
 
 **Request body**
 
-All field are required.
+All fields are required.
 
 | field      | type                    | required |
 | ---------- | ----------------------- | -------- |
@@ -104,6 +104,27 @@ Set http header `Authorization: bearer {token}`.
 
 <br>
 
+# Upload restaurant image
+
+**POST** /restaurant/upload
+
+**Requires login as _ADMIN_**
+
+Set http header `Authorization: bearer {token}`.
+
+**Request body**
+
+Set http header `Content-type: multipart/form-data`
+
+All fields are required
+
+| field      | type             |
+| ---------- | ---------------- |
+| restaurant | non zero integer |
+| image      | file             |
+
+<br>
+
 # Operating hours
 
 ## Get operating hours
@@ -120,7 +141,7 @@ Set http header `Authorization: bearer {token}`.
 Set http header `Authorization: bearer {token}`.
 
 **Request body**  
-All field are required.  
+All fields are required.  
 Top most object is array
 
 | field                | type                         | required |
@@ -153,7 +174,7 @@ Top most object is array
 Set http header `Authorization: bearer {token}`.
 
 **Request body**  
-All field are required.
+All fields are required.
 
 | field           | type                          | required |
 | --------------- | ----------------------------- | -------- |
@@ -196,7 +217,7 @@ Not all fields are requred.
 Set http header `Authorization: bearer {token}`.
 
 **Request body**  
-All field are required.
+All fields are required.
 
 | field           | type                               | required |
 | --------------- | ---------------------------------- | -------- |
@@ -224,7 +245,7 @@ Set http header `Authorization: bearer {token}`.
 
 **Request body**
 
-All field are required.
+All fields are required.
 
 | field     | type                    | required |
 | --------- | ----------------------- | -------- |
