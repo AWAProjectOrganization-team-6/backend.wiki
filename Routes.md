@@ -9,7 +9,7 @@ Http header `Authorization: basic {BASE64_string}`.
 Request must set http Authoriztion header to basic
 and provide user account username and password.
 
-# [Restaurant](Restaurant#restaurant)
+# [Restaurant](Restaurant)
 [Operating hours](Restaurant#operating-hours)
 
 # [Product](Product)
