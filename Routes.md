@@ -11,6 +11,7 @@ and provide user account username and password.
 
 # [Restaurant](Restaurant)
 [Operating hours](Restaurant#operating-hours)
+[Rating](Restaurant#rating)
 
 # [Product](Product)
 [Special offer](Product#special-offer)
