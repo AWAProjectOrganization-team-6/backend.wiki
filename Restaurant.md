@@ -104,7 +104,7 @@ Set http header `Authorization: bearer {token}`.
 
 <br>
 
-# Upload restaurant image
+## Upload restaurant image
 
 **POST** /restaurant/upload
 
