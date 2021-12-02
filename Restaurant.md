@@ -22,21 +22,19 @@
 
 **POST** /restaurant
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
-
+**Request body**  
 All fields are required.
 
-| field       | type                    | required |
-| ----------- | ----------------------- | -------- |
-| name        | string                  | yes      |
-| address     | string                  | yes      |
-| price_level | integer between 1 and 4 | yes      |
-| type        | string                  | yes      |
-| picture     | string                  | yes      |
+| field       | type                    |
+| ----------- | ----------------------- |
+| name        | string                  |
+| address     | string                  |
+| price_level | integer between 1 and 4 |
+| type        | string                  |
+| picture     | string                  |
 
 ```json
 {
@@ -50,34 +48,48 @@ All fields are required.
 
 <br>
 
+## Upload restaurant image
+
+**POST** /restaurant/upload
+
+**Requires login as _ADMIN_**  
+Set http header `Authorization: bearer {token}`.
+
+**Request body**  
+Set http header `Content-type: multipart/form-data`  
+All fields are required
+
+| field      | type             |
+| ---------- | ---------------- |
+| image      | file             |
+| restaurant | non zero integer |
+
+<br>
 ## Modify restaurant
 
 **PUT** /restaurant
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
-
+**Request body**  
 All fields are required.
 
-| field      | type                    | required |
-| ---------- | ----------------------- | -------- |
-| restaurant | non zero integer        | yes      |
-| info       | `restaurantInfo` object | yes      |
+| field      | type                    |
+| ---------- | ----------------------- |
+| restaurant | non zero integer        |
+| info       | `restaurantInfo` object |
 
-**`restaurantInfo` Object**
-
+**`restaurantInfo` Object**  
 All fields are required.
 
-| field       | type                    | required |
-| ----------- | ----------------------- | -------- |
-| name        | string                  | yes      |
-| address     | string                  | yes      |
-| price_level | integer between 1 and 4 | yes      |
-| type        | string                  | yes      |
-| picture     | string                  | yes      |
+| field       | type                    |
+| ----------- | ----------------------- |
+| name        | string                  |
+| address     | string                  |
+| price_level | integer between 1 and 4 |
+| type        | string                  |
+| picture     | string                  |
 
 ```json
 {
@@ -98,30 +110,8 @@ All fields are required.
 
 **DELETE** /restaurant/{restaurantId}
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
-
-<br>
-
-## Upload restaurant image
-
-**POST** /restaurant/upload
-
-**Requires login as _ADMIN_**
-
-Set http header `Authorization: bearer {token}`.
-
-**Request body**
-
-Set http header `Content-type: multipart/form-data`
-
-All fields are required
-
-| field      | type             |
-| ---------- | ---------------- |
-| restaurant | non zero integer |
-| image      | file             |
 
 <br>
 
@@ -144,13 +134,13 @@ Set http header `Authorization: bearer {token}`.
 All fields are required.  
 Top most object is array
 
-| field                | type                         | required |
-| -------------------- | ---------------------------- | -------- |
-| restaurant_id        | non zero integer             | yes      |
-| opening_time         | time string                  | yes      |
-| closing_time         | time string                  | yes      |
-| kitchen_closing_time | integer (should be positive) | yes      |
-| days                 | comma list of week days      | yes      |
+| field                | type                         |
+| -------------------- | ---------------------------- |
+| restaurant_id        | non zero integer             |
+| opening_time         | time string                  |
+| closing_time         | time string                  |
+| kitchen_closing_time | integer (should be positive) |
+| days                 | comma list of week days      |
 
 ```json
 [
@@ -176,10 +166,10 @@ Set http header `Authorization: bearer {token}`.
 **Request body**  
 All fields are required.
 
-| field           | type                          | required |
-| --------------- | ----------------------------- | -------- |
-| restaurant      | non zero integer              | yes      |
-| operating_hours | array of `operatingHoursInfo` | yes      |
+| field           | type                          |
+| --------------- | ----------------------------- |
+| restaurant      | non zero integer              |
+| operating_hours | array of `operatingHoursInfo` |
 
 **`operatingHoursInfo` object**  
 Not all fields are requred.
@@ -219,10 +209,10 @@ Set http header `Authorization: bearer {token}`.
 **Request body**  
 All fields are required.
 
-| field           | type                               | required |
-| --------------- | ---------------------------------- | -------- |
-| restauran       | non zero integer                   | yes      |
-| operating_hours | array of operating hours entry ids | yes      |
+| field           | type                               |
+| --------------- | ---------------------------------- |
+| restauran       | non zero integer                   |
+| operating_hours | array of operating hours entry ids |
 
 ```json
 {
@@ -239,18 +229,16 @@ All fields are required.
 
 **POST** /restaurant/rate
 
-**Requires login as _USER_**
-
+**Requires login as _USER_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
-
+**Request body**  
 All fields are required.
 
-| field     | type                    | required |
-| --------- | ----------------------- | -------- |
-| restauran | non zero integer        | yes      |
-| rating    | integer between 1 and 5 | yes      |
+| field     | type                    |
+| --------- | ----------------------- |
+| restauran | non zero integer        |
+| rating    | integer between 1 and 5 |
 
 ```json
 {

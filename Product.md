@@ -10,24 +10,21 @@
 
 **POST** /products
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
+**Request body**  
+All field are required.  
+Top most object is array.
 
-All field are required.
-
-Top most object is array
-
-| field         | type             | extra info                                        | required |
-| ------------- | ---------------- | ------------------------------------------------- | -------- |
-| restaurant_id | non zero integer |                                                   | yes      |
-| name          | string           |                                                   | yes      |
-| description   | string           |                                                   | yes      |
-| price         | number           |                                                   | yes      |
-| type          | string           |                                                   | yes      |
-| picture       | string           | name of the image to asing after the image upload | yes      |
+| field         | type             | extra info                                         |
+| ------------- | ---------------- | -------------------------------------------------- |
+| restaurant_id | non zero integer |                                                    |
+| name          | string           |                                                    |
+| description   | string           |                                                    |
+| price         | number           |                                                    |
+| type          | string           |                                                    |
+| picture       | string           | name of the image to assign after the image upload |
 
 ```json
 [
@@ -48,20 +45,17 @@ Top most object is array
 
 **POST** /products/upload
 
-**Requires login as _ADDMIN_**
-
+**Requires login as _ADDMIN_**  
 Set http header `Authorization: bearer {token}`
 
-**Request body**
-
-Set http header `Content-type: multipart/form-data`
-
+**Request body**  
+Set http header `Content-type: multipart/form-data`  
 All fields are required.
 
-| field         | type                        | required |
-| ------------- | --------------------------- | -------- |
-| productImages | array of image file objects | yes      |
-| restaurant    | non zero integer            | yes      |
+| field         | type                        |
+| ------------- | --------------------------- |
+| productImages | array of image file objects |
+| restaurant    | non zero integer            |
 
 <br>
 
@@ -69,21 +63,18 @@ All fields are required.
 
 **PATCH** /products
 
-**Requires login as _ADMIN_**
+**Requires login as _ADMIN_**  
+Set http header `Authorization: bearer {token}`
 
-Set http header `Authorization: bearer {token}`.
-
-**Request body**
-
+**Request body**  
 All field are required.
 
-| field      | type                    | required |
-| ---------- | ----------------------- | -------- |
-| restaurant | non zero integer        | yes      |
-| products   | array of `productInfo`s | yes      |
+| field      | type                    |
+| ---------- | ----------------------- |
+| restaurant | non zero integer        |
+| products   | array of `productInfo`s |
 
-**`productInfo` object**
-
+**`productInfo` object**  
 All fields are not required.
 
 | field       | type             | required |
@@ -117,18 +108,16 @@ All fields are not required.
 
 **PATCH** /products
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
-
+**Request body**  
 All field are required.
 
-| field      | type                       | required |
-| ---------- | -------------------------- | -------- |
-| restaurant | non zero integer           | yes      |
-| products   | array of product entry ids | yes      |
+| field      | type                       |
+| ---------- | -------------------------- |
+| restaurant | non zero integer           |
+| products   | array of product entry ids |
 
 ```json
 {
@@ -151,18 +140,16 @@ All field are required.
 
 **POST** /products/special-offers
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
-
+**Request body**  
 All field are required.
 
-| field       | type                   | required |
-| ----------- | ---------------------- | -------- |
-| product_id  | non zero integer       | yes      |
-| percent_off | number between 1 and 0 | yes      |
+| field       | type                   |
+| ----------- | ---------------------- |
+| product_id  | non zero integer       |
+| percent_off | number between 1 and 0 |
 
 ```json
 {
@@ -177,18 +164,16 @@ All field are required.
 
 **PUT** /products/special-offers/{specialOfferId}
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
 
-**Request body**
-
+**Request body**  
 All field are required.
 
-| field       | type                   | required |
-| ----------- | ---------------------- | -------- |
-| product_id  | non zero integer       | yes      |
-| percent_off | number between 1 and 0 | yes      |
+| field       | type                   |
+| ----------- | ---------------------- |
+| product_id  | non zero integer       |
+| percent_off | number between 1 and 0 |
 
 ```json
 {
@@ -203,6 +188,5 @@ All field are required.
 
 **DELETE** /products/special-offers/{specialOfferId}
 
-**Requires login as _ADMIN_**
-
+**Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`.
