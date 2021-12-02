@@ -20,14 +20,14 @@ All field are required.
 
 Top most object is array
 
-| field         | type             | required |
-| ------------- | ---------------- | -------- |
-| restaurant_id | non zero integer | yes      |
-| name          | string           | yes      |
-| description   | string           | yes      |
-| price         | number           | yes      |
-| type          | string           | yes      |
-| picture       | string           | yes      |
+| field         | type             | extra info                                        | required |
+| ------------- | ---------------- | ------------------------------------------------- | -------- |
+| restaurant_id | non zero integer |                                                   | yes      |
+| name          | string           |                                                   | yes      |
+| description   | string           |                                                   | yes      |
+| price         | number           |                                                   | yes      |
+| type          | string           |                                                   | yes      |
+| picture       | string           | name of the image to asing after the image upload | yes      |
 
 ```json
 [
@@ -41,6 +41,27 @@ Top most object is array
     }
 ]
 ```
+
+<br>
+
+## Upload product images
+
+**POST** /products/upload
+
+**Requires login as _ADDMIN_**
+
+Set http header `Authorization: bearer {token}`
+
+**Request body**
+
+Set http header `Content-type: multipart/form-data`
+
+All fields are required.
+
+| field         | type                        | required |
+| ------------- | --------------------------- | -------- |
+| productImages | array of image file objects | yes      |
+| restaurant    | non zero integer            | yes      |
 
 <br>
 
