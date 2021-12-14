@@ -49,7 +49,7 @@ All fields are required
 
 ## PATCH Order
 
-**PATCH** /orders
+**PATCH** /orders/update
 
 **Requires login as _ADMIN_**  
 Set http header `Authorization: bearer {token}`
